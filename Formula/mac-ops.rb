@@ -1,8 +1,8 @@
 class MacOps < Formula
   desc "macOS system optimization CLI tool"
   homepage "https://github.com/seunggabi/mac-ops"
-  url "https://github.com/seunggabi/mac-ops/releases/download/v1.5.3/patched.tar.gz"
-  sha256 "744bc6711860d9e033e647ed944d532591d966b971fdee3c5aa2beac22be4800"
+  url "https://github.com/seunggabi/mac-ops/releases/download/v1.5.4/patched.tar.gz"
+  sha256 "465e530f1a43232b5d7bdbe676caf4f392542ac688e07a2e2c6ff47e78f74aa7"
   license "MIT"
 
   depends_on :macos
