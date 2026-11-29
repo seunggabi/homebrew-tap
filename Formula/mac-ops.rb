@@ -21,9 +21,11 @@ class MacOps < Formula
       To enable scheduled cleanup, run:
         mac-ops install
 
-      Full Disk Access is required for some cleanup operations.
-      Go to System Settings > Privacy & Security > Full Disk Access
-      and add your terminal application.
+      Full Disk Access is optional; without it, protected folders are skipped.
+      For the scheduled agent, add /bin/zsh in System Settings >
+      Privacy & Security > Full Disk Access (adding the mac-ops script
+      has no effect). This gives every zsh script Full Disk Access.
+      See https://github.com/seunggabi/mac-ops#full-disk-access-optional
     EOS
   end
 
