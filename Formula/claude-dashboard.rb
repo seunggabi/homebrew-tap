@@ -5,21 +5,21 @@
 class ClaudeDashboard < Formula
   desc "k9s-style TUI for managing Claude Code sessions"
   homepage "https://github.com/seunggabi/claude-dashboard"
-  version "0.23.0"
+  version "0.24.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.23.0/claude-dashboard_0.23.0_darwin_amd64.tar.gz"
-      sha256 "9bb49d0957888778b6055b18def0dec16999bbce408d268b65e8a3837258dcb4"
+      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.24.0/claude-dashboard_0.24.0_darwin_amd64.tar.gz"
+      sha256 "f4de952bab42e6f5323b34d5ef3eadea44395275ccf8d68d3911551636b3b3a8"
 
       define_method(:install) do
         bin.install "claude-dashboard"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.23.0/claude-dashboard_0.23.0_darwin_arm64.tar.gz"
-      sha256 "11b4cecae40d166581e97bd4a47c2ecbadd6fb3d6c29924d202bf78c1d90e275"
+      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.24.0/claude-dashboard_0.24.0_darwin_arm64.tar.gz"
+      sha256 "9ef559dd70e59102aff3bf4efd8aabdee7651a3b3b69cfb94514547f5acc426a"
 
       define_method(:install) do
         bin.install "claude-dashboard"
@@ -29,15 +29,15 @@ class ClaudeDashboard < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.23.0/claude-dashboard_0.23.0_linux_amd64.tar.gz"
-      sha256 "5c2969aaebf1504ff5b8f956af91de22b3a8aea6fd0cb4ac9dbc641c285eba22"
+      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.24.0/claude-dashboard_0.24.0_linux_amd64.tar.gz"
+      sha256 "8a1ef6102971ce8d8686e397a7cf651ba38f0bc9fd05192f0c3913fd00ddba1c"
       define_method(:install) do
         bin.install "claude-dashboard"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.23.0/claude-dashboard_0.23.0_linux_arm64.tar.gz"
-      sha256 "210bc9d865bfa18250e67b075adaf26d3117b1ebb27c5e5e3e1867d4d976deed"
+      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.24.0/claude-dashboard_0.24.0_linux_arm64.tar.gz"
+      sha256 "1cda590fb7ad035c4ca21a583396d84d89fb0a5b58a1ce19b4a37dabf97db765"
       define_method(:install) do
         bin.install "claude-dashboard"
       end
@@ -45,7 +45,7 @@ class ClaudeDashboard < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       claude-dashboard does not change your tmux configuration on install.
       The first time you run it in a terminal it shows what it would change
       and asks before doing anything.
