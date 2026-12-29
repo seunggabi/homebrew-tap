@@ -3,8 +3,8 @@ class AgentKakao < Formula
 
   desc "KakaoTalk as a CLI and MCP server for AI agents, with allowlisted rooms"
   homepage "https://github.com/seunggabi/agent-kakao"
-  url "https://github.com/seunggabi/agent-kakao/archive/refs/tags/v1.8.1.tar.gz"
-  sha256 "c83ed25005c2001450106ef048d953f2da2b3ccdffa773f7343021fdf81d82c1"
+  url "https://github.com/seunggabi/agent-kakao/archive/refs/tags/v1.8.2.tar.gz"
+  sha256 "138ea5d9f5a2d8c9262a65e7716d564ce162238606e10727261e64d9b4db88ce"
   license "MIT"
 
   depends_on :macos
