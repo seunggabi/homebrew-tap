@@ -5,21 +5,21 @@
 class ClaudeDashboard < Formula
   desc "k9s-style TUI for managing Claude Code sessions"
   homepage "https://github.com/seunggabi/claude-dashboard"
-  version "0.26.1"
+  version "0.27.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.26.1/claude-dashboard_0.26.1_darwin_amd64.tar.gz"
-      sha256 "ef76307e1ebed1569f8e6d05fced4ac6c7b340996afc03518142df1d5b582733"
+      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.27.0/claude-dashboard_0.27.0_darwin_amd64.tar.gz"
+      sha256 "bba0367844316369c24e6ef49f4e33d16a83482b89abb9ad5e11a18667bc43a1"
 
       define_method(:install) do
         bin.install "claude-dashboard"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.26.1/claude-dashboard_0.26.1_darwin_arm64.tar.gz"
-      sha256 "71caabbd7968d517ae9d97f36a323a7db562452e684fdff267d7244ef7974468"
+      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.27.0/claude-dashboard_0.27.0_darwin_arm64.tar.gz"
+      sha256 "0dd4cb439ad9121f8e1cfe9174125da001e57325053929e667e33fe4dbf27f5a"
 
       define_method(:install) do
         bin.install "claude-dashboard"
@@ -29,15 +29,15 @@ class ClaudeDashboard < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.26.1/claude-dashboard_0.26.1_linux_amd64.tar.gz"
-      sha256 "4aadeefed2aba076a7e0690291cddfa182556f184efc00fbf5a465441998d116"
+      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.27.0/claude-dashboard_0.27.0_linux_amd64.tar.gz"
+      sha256 "f57bf18e3e43e1e44fb2abd316ea9bd5ac95bfcb35de524683b605fd12d61eff"
       define_method(:install) do
         bin.install "claude-dashboard"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.26.1/claude-dashboard_0.26.1_linux_arm64.tar.gz"
-      sha256 "5db5578df0eff31064da3ce00a0b7ff92622f5a14c43124c4c9a8da6ee35f0dd"
+      url "https://github.com/seunggabi/claude-dashboard/releases/download/v0.27.0/claude-dashboard_0.27.0_linux_arm64.tar.gz"
+      sha256 "47cb443bbe8a25165bd1959723e62a9507651a0af8d329840aa5c75b23712390"
       define_method(:install) do
         bin.install "claude-dashboard"
       end
