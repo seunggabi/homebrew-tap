@@ -7,7 +7,7 @@ Homebrew tap for [seunggabi](https://github.com/seunggabi) projects.
 | Formula | Description |
 |---------|-------------|
 | [mac-ops](https://github.com/seunggabi/mac-ops) | macOS system optimization CLI tool |
-| [claude-dashboard](https://github.com/seunggabi/claude-dashboard) | k9s-style TUI for managing Claude Code sessions |
+| [agent9s](https://github.com/seunggabi/agent9s) | k9s-style TUI for managing Claude Code and Codex sessions (was claude-dashboard) |
 | [agent-kakao](https://github.com/seunggabi/agent-kakao) | KakaoTalk as a CLI and MCP server for AI agents (macOS) |
 
 ## Install
@@ -22,10 +22,10 @@ brew tap seunggabi/tap
 brew install seunggabi/tap/mac-ops
 ```
 
-### claude-dashboard
+### agent9s
 
 ```bash
-brew install seunggabi/tap/claude-dashboard
+brew install seunggabi/tap/agent9s
 ```
 
 ### agent-kakao
@@ -38,7 +38,7 @@ brew install seunggabi/tap/agent-kakao
 
 ```bash
 brew upgrade mac-ops
-brew upgrade claude-dashboard
+brew upgrade seunggabi/tap/agent9s
 brew upgrade agent-kakao
 ```
 
@@ -46,7 +46,7 @@ brew upgrade agent-kakao
 
 ```bash
 brew uninstall mac-ops
-brew uninstall claude-dashboard
+brew uninstall agent9s
 brew uninstall agent-kakao
 brew untap seunggabi/tap
 ```
