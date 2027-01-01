@@ -5,21 +5,21 @@
 class Agent9s < Formula
   desc "k9s-style TUI for managing Claude Code and Codex sessions"
   homepage "https://github.com/seunggabi/agent9s"
-  version "0.30.0"
+  version "0.31.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/seunggabi/agent9s/releases/download/v0.30.0/claude-dashboard_0.30.0_darwin_amd64.tar.gz"
-      sha256 "92d2dd555032b01c6893c8a4ea05c2910e0f2688d504344df4685aef3562f5df"
+      url "https://github.com/seunggabi/agent9s/releases/download/v0.31.0/claude-dashboard_0.31.0_darwin_amd64.tar.gz"
+      sha256 "10deb5ec65aeb236edfd02fe8a62a3f01d0b17addd770134e90588757d97751b"
 
       define_method(:install) do
         bin.install "agent9s", "claude-dashboard"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/seunggabi/agent9s/releases/download/v0.30.0/claude-dashboard_0.30.0_darwin_arm64.tar.gz"
-      sha256 "a519ead4248a22a602db117f586059888571d8cf9a903518623e6ede2915a29c"
+      url "https://github.com/seunggabi/agent9s/releases/download/v0.31.0/claude-dashboard_0.31.0_darwin_arm64.tar.gz"
+      sha256 "d09490370e974ac0a406958b4b9da15dafbfdb269773fd94742ea52a44b23bcb"
 
       define_method(:install) do
         bin.install "agent9s", "claude-dashboard"
@@ -29,15 +29,15 @@ class Agent9s < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/seunggabi/agent9s/releases/download/v0.30.0/claude-dashboard_0.30.0_linux_amd64.tar.gz"
-      sha256 "8c04b3e577f826a7e90add454891b11b868ec90e0abee5c1cd36eed968a91238"
+      url "https://github.com/seunggabi/agent9s/releases/download/v0.31.0/claude-dashboard_0.31.0_linux_amd64.tar.gz"
+      sha256 "99d16473a4a97ee6eae113f2bd30c72695fb063a98beedbd2ecbd1dff517ccf5"
       define_method(:install) do
         bin.install "agent9s", "claude-dashboard"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/seunggabi/agent9s/releases/download/v0.30.0/claude-dashboard_0.30.0_linux_arm64.tar.gz"
-      sha256 "ec2abcae829b0814513e44625613117189ebae8e2e556579cfa4e04aadb4242c"
+      url "https://github.com/seunggabi/agent9s/releases/download/v0.31.0/claude-dashboard_0.31.0_linux_arm64.tar.gz"
+      sha256 "46d8dd90fc8f2aa5ebe99d3fbe251de8f1652dc8d7ece03e55590c7fb19c5d58"
       define_method(:install) do
         bin.install "agent9s", "claude-dashboard"
       end
